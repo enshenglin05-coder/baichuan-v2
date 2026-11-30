@@ -1,0 +1,19 @@
+{
+  "formulaIdentifier": "HAVERSINE_SPHERICAL",
+  "formulaVersion": "1.0.0",
+  "geofenceParams": {
+    "centerLat": 25.033,
+    "centerLng": 121.5654,
+    "radiusKm": 2.0
+  },
+  "geofenceType": "RADIAL_CIRCLE",
+  "isArchived": false,
+  "latitude": 25.033,
+  "longitude": 121.5654,
+  "packetCode": "12",
+  "packetId": "ui5_pkt_12_1796053794990",
+  "radiusKm": 2.0,
+  "remainingCount": 100,
+  "text": "大  觀  路。館 前 西 路 口 南 雅 夜 市 光 頭 佬 豆 滷 雞 祝 您 順 心",
+  "timestamp": "2026-11-30 23:49:54.996"
+}
