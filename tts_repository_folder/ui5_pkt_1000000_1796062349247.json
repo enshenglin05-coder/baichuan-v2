@@ -1,0 +1,19 @@
+{
+  "formulaIdentifier": "HAVERSINE_SPHERICAL",
+  "formulaVersion": "1.0.0",
+  "geofenceParams": {
+    "centerLat": 25.0024984,
+    "centerLng": 121.4976831,
+    "radiusKm": 2.0
+  },
+  "geofenceType": "RADIAL_CIRCLE",
+  "isArchived": false,
+  "latitude": 25.0024984,
+  "longitude": 121.4976831,
+  "packetCode": "1000000",
+  "packetId": "ui5_pkt_1000000_1796062349247",
+  "radiusKm": 2.0,
+  "remainingCount": 100,
+  "text": "廣濟宮開彰聖王守護您",
+  "timestamp": "2026-12-01 02:12:29.249"
+}
