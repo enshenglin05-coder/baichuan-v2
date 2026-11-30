@@ -1,0 +1,19 @@
+{
+  "formulaIdentifier": "HAVERSINE_SPHERICAL",
+  "formulaVersion": "1.0.0",
+  "geofenceParams": {
+    "centerLat": 25.0025158,
+    "centerLng": 121.497689,
+    "radiusKm": 2.0
+  },
+  "geofenceType": "RADIAL_CIRCLE",
+  "isArchived": false,
+  "latitude": 25.0025158,
+  "longitude": 121.497689,
+  "packetCode": "1230000",
+  "packetId": "ui5_pkt_1230000_1796065192101",
+  "radiusKm": 2.0,
+  "remainingCount": 100,
+  "text": "測試",
+  "timestamp": "2026-12-01 02:59:52.102"
+}
